@@ -8,12 +8,12 @@ To keep our launched unit airborne for as long as possible. What we did: <br>
 
 ### Payload 
 
-A CubeCell GPS unit. <br>
+A CubeCell LoRaWAN GPS unit. <br>
 ![D](https://github.com/Tomi-1997/CS-3rdYear/blob/main/New%20Space/HAB/pics/Payload.jpg) <br>
 ![D](https://github.com/Tomi-1997/CS-3rdYear/blob/main/New%20Space/HAB/pics/Disassembled.jpeg) <br>
 ![D](https://github.com/Tomi-1997/CS-3rdYear/blob/main/New%20Space/HAB/pics/Package.jpeg) <br>
 ### Groundstation
-We used an ESP32 Wireless Stick to receive info from the payload and write to file. <br>
+We used an ESP32 Wireless Stick with a LoRa chip to receive info from the payload and write to file. <br>
 It uploaded the file to this [github repository](https://github.com/sonyamonyaa/SpaceLog/tree/main) every half an hour. <br>
 ### Launch
 ![D](https://github.com/Tomi-1997/CS-3rdYear/blob/main/New%20Space/HAB/pics/Launch.JPG) <br>
